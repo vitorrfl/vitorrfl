@@ -14,12 +14,13 @@ import subprocess
 import sys
 from datetime import date, datetime
 
-# Paleta gruvbox, a mesma escrita na mao nos cards do README.
-BG = "#282828"
-TITLE = "#fabd2f"
-TEXT = "#ebdbb2"
-LINE = "#fe8019"
-POINT = "#fabd2f"
+# Preto com verde, a mesma paleta do banner e do cartao de estatisticas.
+BG = "#0a0a0a"
+BORDER = "#262626"
+TITLE = "#f5f5f5"
+TEXT = "#a3a3a3"
+LINE = "#4ade80"
+POINT = "#4ade80"
 
 DIAS = 30
 W, H = 1000, 300
@@ -119,15 +120,15 @@ def monta_svg(usuario, dias):
     )
     p.append(
         f'<defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1">'
-        f'<stop offset="0%" stop-color="{LINE}" stop-opacity="0.55"/>'
+        f'<stop offset="0%" stop-color="{LINE}" stop-opacity="0.28"/>'
         f'<stop offset="100%" stop-color="{LINE}" stop-opacity="0.02"/>'
         f"</linearGradient></defs>"
     )
-    p.append(f'<rect width="{W}" height="{H}" rx="16" fill="{BG}"/>')
+    p.append(f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="16" fill="{BG}" stroke="{BORDER}"/>')
 
     p.append(
         f'<text x="{ML}" y="38" fill="{TITLE}" font-size="20" '
-        f'font-weight="600">Gráfico de atividade — últimos {DIAS} dias</text>'
+        f'font-weight="600"><tspan fill="{LINE}">$</tspan> Atividade nos últimos {DIAS} dias</text>'
     )
     p.append(
         f'<text x="{ML}" y="58" fill="{TEXT}" font-size="13" '

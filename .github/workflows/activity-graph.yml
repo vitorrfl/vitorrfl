@@ -1,6 +1,7 @@
-name: Gera o grafico de atividade
+name: Gera o grafico e as estatisticas
 
-# Gera o SVG do grafico de atividade dos ultimos 30 dias e publica na
+# Gera o grafico de atividade dos ultimos 30 dias e o cartao de estatisticas
+# (que conta os repositorios privados, ver estatisticas.mjs) e publica na
 # branch "output", do mesmo jeito que o workflow da cobrinha. Substitui o
 # github-readme-activity-graph.vercel.app, que saiu do ar de vez
 # (HTTP 402 DEPLOYMENT_DISABLED) por estourar a cota do Vercel.
@@ -15,6 +16,10 @@ on:
     branches:
       - main
 
+# Os dois workflows trocam a branch "output" inteira: um espera o outro.
+concurrency:
+  group: branch-output
+
 jobs:
   gerar:
     runs-on: ubuntu-latest
@@ -28,13 +33,29 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Gera o SVG
+      - name: Gera o grafico de atividade
         env:
           # o token padrao do Actions ja le contribuicoes publicas
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python .github/scripts/activity_graph.py \
             "${{ github.repository_owner }}" dist/activity-graph.svg
+
+      # Sem o segredo STATS_TOKEN o cartao sai com a ultima medicao gravada.
+      # A medicao mais nova fica na "output", para valer se o token vencer.
+      - name: Gera o cartao de estatisticas
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: |
+          git fetch origin output --depth 1 || true
+          if git show origin/output:estatisticas.json > /tmp/medicao.json 2>/dev/null; then
+            cp /tmp/medicao.json .github/dados/estatisticas.json
+          fi
+          node .github/scripts/estatisticas.mjs dist/estatisticas.svg
+          if [ -n "$STATS_TOKEN" ]; then
+            cp .github/dados/estatisticas.json dist/estatisticas.json
+          fi
 
       # A action abaixo substitui a branch "output" inteira pelo conteudo de
       # dist/. Como a cobrinha publica os SVGs dela na mesma branch, sem este

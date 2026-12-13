@@ -15,6 +15,10 @@ on:
     branches:
       - main
 
+# Os dois workflows trocam a branch "output" inteira: um espera o outro.
+concurrency:
+  group: branch-output
+
 jobs:
   gerar:
     runs-on: ubuntu-latest
@@ -28,12 +32,12 @@ jobs:
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          # Cores escritas na mao para casar com a paleta gruvbox
-          # usada nos cards de estatistica do README.
+          # Cores escritas na mao para casar com o preto e verde do banner
+          # e dos cartoes do README.
           # color_dots vai do quadradinho vazio ao de maior atividade.
           outputs: |
-            dist/snake.svg?color_snake=%23fe8019&color_dots=%23ebdbb2,%23d5c4a1,%23bdae93,%23fabd2f,%23fe8019
-            dist/snake-dark.svg?color_snake=%23fe8019&color_dots=%23282828,%23504945,%23bdae93,%23fabd2f,%23fe8019
+            dist/snake.svg?color_snake=%230a0a0a&color_dots=%23ebedf0,%23bbf7d0,%2386efac,%2322c55e,%2315803d
+            dist/snake-dark.svg?color_snake=%23f5f5f5&color_dots=%230a0a0a,%2314532d,%2315803d,%2322c55e,%234ade80
 
       # Mesmo cuidado do workflow do grafico de atividade: a action troca a
       # branch "output" inteira pelo conteudo de dist/, entao e preciso trazer
