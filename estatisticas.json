@@ -1,0 +1,33 @@
+{
+  "medidoEm": "2026-12-26",
+  "commits": 1222,
+  "prs": 248,
+  "issues": 86,
+  "projetos": 12,
+  "linguagens": [
+    {
+      "nome": "TypeScript",
+      "pct": 74.5
+    },
+    {
+      "nome": "HTML",
+      "pct": 12.5
+    },
+    {
+      "nome": "JavaScript",
+      "pct": 7.4
+    },
+    {
+      "nome": "Python",
+      "pct": 3
+    },
+    {
+      "nome": "CSS",
+      "pct": 2.2
+    },
+    {
+      "nome": "Outras",
+      "pct": 0.4
+    }
+  ]
+}

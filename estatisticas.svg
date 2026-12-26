@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="Segoe UI, Ubuntu, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Estatísticas do GitHub de Vitor Felipe</title><desc id="d">Contribuições: 1.539, Commits: 1.222, Pull requests: 248, Issues: 86, Repositórios: 12. Linguagens: TypeScript 74,5%, HTML 12,5%, JavaScript 7,4%, Python 3%, CSS 2,2%, Outras 0,4%</desc>
+<rect x="0.5" y="0.5" width="999" height="299" rx="16" fill="#0a0a0a" stroke="#262626"/>
+<text x="40" y="42" fill="#f5f5f5" font-size="20" font-weight="600"><tspan fill="#4ade80">$</tspan> Números do GitHub</text>
+<text x="960" y="42" fill="#a3a3a3" font-size="14" text-anchor="end">inclui repositórios privados · medido em 26/12/2026</text>
+<text x="40" y="84" fill="#a3a3a3" font-size="15">Contribuições</text>
+<text x="40" y="126" fill="#f5f5f5" font-size="38" font-weight="600">1.539</text>
+<text x="40" y="148" fill="#a3a3a3" font-size="13">no último ano</text>
+<text x="224" y="84" fill="#a3a3a3" font-size="15">Commits</text>
+<text x="224" y="126" fill="#f5f5f5" font-size="38" font-weight="600">1.222</text>
+<text x="224" y="148" fill="#a3a3a3" font-size="13">no último ano</text>
+<text x="408" y="84" fill="#a3a3a3" font-size="15">Pull requests</text>
+<text x="408" y="126" fill="#f5f5f5" font-size="38" font-weight="600">248</text>
+<text x="408" y="148" fill="#a3a3a3" font-size="13">no total</text>
+<text x="592" y="84" fill="#a3a3a3" font-size="15">Issues</text>
+<text x="592" y="126" fill="#f5f5f5" font-size="38" font-weight="600">86</text>
+<text x="592" y="148" fill="#a3a3a3" font-size="13">no total</text>
+<text x="776" y="84" fill="#a3a3a3" font-size="15">Repositórios</text>
+<text x="776" y="126" fill="#f5f5f5" font-size="38" font-weight="600">12</text>
+<text x="776" y="148" fill="#a3a3a3" font-size="13">com commits no último ano</text>
+<line x1="40" y1="174.5" x2="960" y2="174.5" stroke="#262626"/>
+<text x="40" y="206" fill="#a3a3a3" font-size="15">Linguagens</text>
+<clipPath id="barra"><rect x="40" y="222" width="920" height="10" rx="5"/></clipPath>
+<g clip-path="url(#barra)">
+<rect x="40.0" y="222" width="683.4" height="10" fill="#338ced"/>
+<rect x="725.4" y="222" width="113.0" height="10" fill="#e76624"/>
+<rect x="840.4" y="222" width="66.1" height="10" fill="#00a888"/>
+<rect x="908.5" y="222" width="25.6" height="10" fill="#d28e05"/>
+<rect x="936.1" y="222" width="18.2" height="10" fill="#e24d8b"/>
+<rect x="956.3" y="222" width="1.7" height="10" fill="#737373"/>
+</g>
+<circle cx="45" cy="259" r="5" fill="#338ced"/>
+<text x="57" y="264" fill="#f5f5f5" font-size="15">TypeScript <tspan fill="#a3a3a3">74,5%</tspan></text>
+<circle cx="198.33333333333334" cy="259" r="5" fill="#e76624"/>
+<text x="210.33333333333334" y="264" fill="#f5f5f5" font-size="15">HTML <tspan fill="#a3a3a3">12,5%</tspan></text>
+<circle cx="351.6666666666667" cy="259" r="5" fill="#00a888"/>
+<text x="363.6666666666667" y="264" fill="#f5f5f5" font-size="15">JavaScript <tspan fill="#a3a3a3">7,4%</tspan></text>
+<circle cx="505" cy="259" r="5" fill="#d28e05"/>
+<text x="517" y="264" fill="#f5f5f5" font-size="15">Python <tspan fill="#a3a3a3">3%</tspan></text>
+<circle cx="658.3333333333334" cy="259" r="5" fill="#e24d8b"/>
+<text x="670.3333333333334" y="264" fill="#f5f5f5" font-size="15">CSS <tspan fill="#a3a3a3">2,2%</tspan></text>
+<circle cx="811.6666666666667" cy="259" r="5" fill="#737373"/>
+<text x="823.6666666666667" y="264" fill="#f5f5f5" font-size="15">Outras <tspan fill="#a3a3a3">0,4%</tspan></text>
+</svg>
